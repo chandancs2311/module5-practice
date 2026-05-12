@@ -1,2 +1,5 @@
 version1
+ HEAD
 buggy feature
+
+ c23a571 (version1)
